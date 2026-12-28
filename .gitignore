@@ -1,0 +1,6 @@
+.venv/
+fastf1_cache/
+.idea/
+__pycache__/
+.DS_Store
+data/raw/
